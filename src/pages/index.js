@@ -36,6 +36,7 @@ export default function Home() {
           </div>
           <DepartureBoard />
         </header>
+        <Link to="/wiki" className="home__net"><b>이면세계의 인터넷에 접속하기</b><span>그곳 사람들이 쓰는 위키, 열차 정보, 게시판, 역 카메라</span></Link>
         <nav className="home__cards" aria-label="설정집">
           {CARDS.map(({to, icon: Icon, hue, title, text}) => (
             <Link key={to} to={to} className="home__card">

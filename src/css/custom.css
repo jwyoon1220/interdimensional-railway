@@ -214,3 +214,7 @@ a[data-footnote-ref], section[data-footnotes] li { scroll-margin-top: calc(var(-
 }
 .footnote-popup p { margin: 0 0 .6rem; }
 .footnote-popup p:last-child { margin: 0; }
+
+.home__net { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; padding: 1rem 1.25rem; margin-bottom: 1.5rem; border-radius: 8px; background: #0b0b0d; color: #d4d4d8; }
+.home__net b { color: #ffb020; }
+.home__net:hover { color: #fff; text-decoration: none; }
