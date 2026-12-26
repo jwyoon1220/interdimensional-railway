@@ -3,8 +3,8 @@
 export default {
   title: '이면철도 세계관 설정집',
   tagline: '철도 기반 리미널 스페이스 · 변칙현상 · 생존 및 탐사',
-  url: 'https://jwyoon1220.github.io',
-  baseUrl: '/interdimensional-railway/',
+  url: 'https://interdimensional-railway.pages.dev',
+  baseUrl: '/',
   organizationName: 'jwyoon1220',
   projectName: 'interdimensional-railway',
   trailingSlash: false,
