@@ -1,23 +1,22 @@
 ---
-title: "참여 방법"
-sidebar_position: 10
+title: 참여 방법
+sidebar_position: 2
 ---
 
-댓글과 편집 요청에는 GitHub 계정이 필요합니다. 읽기만 할 때는 로그인하지 않아도 됩니다.
-
-## 댓글
-
-각 문서 맨 아래의 댓글창에서 GitHub로 로그인한 뒤 작성합니다. 댓글은 [GitHub Discussions](https://github.com/jwyoon1220/interdimensional-railway/discussions)에 공개로 저장됩니다.
+댓글과 편집 요청에는 GitHub 계정이 필요합니다.
 
 ## 편집 요청
 
-1. 고치려는 문서 아래의 **편집 요청**을 누르고 GitHub에 로그인합니다.
-2. 저장소를 포크하라는 안내가 나오면 따릅니다. 원본은 바뀌지 않습니다.
-3. 내용을 고치고 변경을 제안한 뒤, Pull Request를 만듭니다.
-4. 관리자가 검토해 승인하면 사이트에 반영됩니다.
+1. 문서 아래의 **편집 요청**을 누르고 GitHub에 로그인합니다.
+2. 포크 안내가 나오면 따른 뒤 내용을 고칩니다.
+3. 변경을 제안하고 Pull Request를 만듭니다. 관리자가 승인하면 반영됩니다.
 
-새 설정은 [문서 사용 기준](./intro.md#문서-사용-기준)에 따라 **제안**으로 적어 주세요. 레벨을 추가할 때는 [표준 양식](./levels/template.md)을, 기존 설정과 맞는지는 [설정 충돌 방지](./meta/consistency-rules.md)를 참고하세요.
+승인된 내용은 확정 설정이 됩니다. 쓰기 전에 [지켜야 할 것](./notes.md#지켜야-할-것)을 확인해 주세요.
+
+## 레벨 문서에 적을 것
+
+공간과 환경, 개체, 생활자원, 역과 승강장, 확인된 열차 계통, 진입·이탈 기록, 철도국 시설, 미확인 현상, 사건 기록. 아는 항목만 적으면 됩니다. 열차 계통은 고정 노선이 아니라 확인된 정차계획으로 적고, 철도국 업무 위험등급은 섞어 쓰지 않습니다.
 
 ## 라이선스
 
-기여한 내용은 이 설정집과 같은 [GNU FDL 1.3 또는 그 이후 판](https://github.com/jwyoon1220/interdimensional-railway/blob/main/LICENSE)으로 공개됩니다. 직접 쓴 글이나 이 라이선스로 배포할 수 있는 글만 올려 주세요.
+기여한 글은 [GNU FDL 1.3 또는 그 이후 판](https://github.com/jwyoon1220/interdimensional-railway/blob/main/LICENSE)으로 공개됩니다. 직접 쓴 글이나 이 라이선스로 배포할 수 있는 글만 올려 주세요.

@@ -1,7 +1,8 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 export default {
-  title: '이면철도 세계관 설정집',
+  title: '이면철도',
+  favicon: 'img/logo.svg',
   tagline: '철도 기반 리미널 스페이스 · 변칙현상 · 생존 및 탐사',
   url: 'https://interdimensional-railway.pages.dev',
   baseUrl: '/',
@@ -21,12 +22,23 @@ export default {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
-          onInlineTags: 'throw',
+          breadcrumbs: false,
           editUrl: 'https://github.com/jwyoon1220/interdimensional-railway/edit/main/',
         },
         blog: false,
-        pages: false,
+        theme: {
+          customCss: [
+            './node_modules/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css',
+            './src/css/custom.css',
+          ],
+        },
       }),
+    ],
+  ],
+  themes: [
+    [
+      '@easyops-cn/docusaurus-search-local',
+      { hashed: true, language: ['en', 'ko'], docsRouteBasePath: '/', indexBlog: false, highlightSearchTermsOnTargetPage: false },
     ],
   ],
   themeConfig:
@@ -35,9 +47,11 @@ export default {
       colorMode: { respectPrefersColorScheme: true },
       navbar: {
         title: '이면철도',
+        logo: { alt: '', src: 'img/logo.svg' },
         items: [
-          { type: 'docSidebar', sidebarId: 'docs', position: 'left', label: '설정집' },
-          { type: 'doc', docId: 'levels/index', position: 'left', label: '레벨 목록' },
+          { type: 'search', position: 'left' },
+          { to: '/world', activeBaseRegex: '^/(world|railway|safety|bureau|danger)$', position: 'right', label: '설정' },
+          { to: '/levels', position: 'right', label: '레벨' },
           { href: 'https://github.com/jwyoon1220/interdimensional-railway', label: 'GitHub', position: 'right' },
         ],
       },
