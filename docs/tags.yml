@@ -1,0 +1,12 @@
+confirmed:
+  label: 확정
+  permalink: /confirmed
+  description: 작가가 명시하거나 채택한 설정
+proposed:
+  label: 제안
+  permalink: /proposed
+  description: 제시했으나 확정되지 않은 세부안
+draft-level:
+  label: 레벨 초안
+  permalink: /draft-level
+  description: 설계 초안 단계의 레벨
