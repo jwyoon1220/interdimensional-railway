@@ -9,7 +9,7 @@ function LevelPlate({no, sdc}) {
   return (
     <div className="level-plate">
       <span className="level-plate__no">레벨 {no}</span>
-      <Link to="/danger" className={`sdc sdc--${tone}`}>{sdc}</Link>
+      <Link to="/danger/sdc" className={`sdc sdc--${tone}`}>{sdc}</Link>
       <span>{[grade, ...threats].join(' · ')}</span>
     </div>
   );

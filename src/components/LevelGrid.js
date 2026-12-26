@@ -19,16 +19,11 @@ function LevelCard({item}) {
   );
 }
 
-// 카드는 docs/levels 안의 문서에서 자동으로 만들어진다.
+// 카드는 docs/levels 안의 문서에서 번호순으로 자동으로 만들어진다.
 export default function LevelGrid() {
-  return useCurrentSidebarCategory().items
-    .filter((group) => group.type === 'category')
-    .map((group) => (
-      <section key={group.label}>
-        <h2>{group.label}</h2>
-        <div className="level-grid">
-          {group.items.map((item) => <LevelCard key={item.docId} item={item} />)}
-        </div>
-      </section>
-    ));
+  return (
+    <div className="level-grid">
+      {useCurrentSidebarCategory().items.map((item) => <LevelCard key={item.docId} item={item} />)}
+    </div>
+  );
 }

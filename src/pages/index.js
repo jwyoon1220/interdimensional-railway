@@ -9,7 +9,7 @@ const CARDS = [
   {to: '/safety', icon: ShieldCheck, hue: 'green', title: '시설과 안전', text: '열차 안은 절대적으로 안전하다. 그 경계는 어디까지인가.'},
   {to: '/bureau', icon: Building2, hue: 'violet', title: '철도국', text: '이미 존재하던 철도의 규칙을 해독해 일부만 운용하는 기관.'},
   {to: '/danger', icon: TriangleAlert, hue: 'red', title: '위험 등급', text: '레벨을 평가하는 민간 등급과 작업을 평가하는 철도국 등급.'},
-  {to: '/levels', icon: DoorOpen, hue: 'pink', title: '레벨', text: '어느 신도시부터 막차 이후까지, 열차가 서는 19개의 공간.'},
+  {to: '/levels', icon: DoorOpen, hue: 'pink', title: '레벨', text: '어느 신도시부터 막차 이후까지, 열차가 서는 저마다 다른 공간.'},
 ];
 
 function DepartureBoard() {

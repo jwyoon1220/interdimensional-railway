@@ -9,6 +9,6 @@ export function readSdc(sdc) {
   return {
     tone: n <= 2 ? 'safe' : n <= 4 ? 'low' : n <= 6 ? 'mid' : 'high',
     grade: GRADE[n],
-    threats: [...m[2]].map((c) => THREAT[c]).filter(Boolean),
+    threats: m[2].split('').map((c) => THREAT[c]).filter(Boolean),
   };
 }

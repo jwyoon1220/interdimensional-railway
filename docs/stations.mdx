@@ -1,0 +1,21 @@
+---
+title: 역 등급
+---
+
+import Link from '@docusaurus/Link';
+import TopicGrid from '@site/src/components/TopicGrid';
+
+철도국은 역과 운전 시설을 등급으로 나눈다. 등급은 **누가 근무하고 어떤 일을 하는지**를 나타내며, 안전한 정도와는 관계가 없다.
+
+<table className="station-tree">
+  <tbody>
+    <tr><th colSpan="3"><Link to="/stations/managing">관리역</Link></th></tr>
+    <tr><td><Link to="/stations/ordinary">보통역</Link></td><td><Link to="/stations/operating">운전간이역</Link></td><td><Link to="/stations/staffed">배치간이역</Link></td></tr>
+    <tr><td><Link to="/stations/agency-a">갑종</Link> / <Link to="/stations/agency-b">을종위탁발매소</Link></td><td><Link to="/stations/unstaffed">무배치간이역</Link><br />(<Link to="/stations/commissioned">업무위탁역</Link>)</td><td><Link to="/stations/temporary">임시승강장</Link></td></tr>
+    <tr><td><Link to="/stations/yard">조차장</Link></td><td><Link to="/stations/passing">신호장</Link></td><td><Link to="/stations/signal">신호소</Link></td></tr>
+  </tbody>
+</table>
+
+관리역이 가장 위에 있고, 나머지는 관리역에 소속된다. 레벨마다 있는 역은 각 [레벨](./levels.mdx) 문서의 **역** 항목에 적는다.
+
+<TopicGrid />
